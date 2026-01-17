@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="create-bg">
+
+  <div class="container">
+    <div class="card">
+      <h2>🧠 Create New Quiz</h2>
+      <p>Fill all details</p>
+
+      <input type="text" id="title" placeholder="Quiz Title">
+      <textarea id="question" placeholder="Enter Question"></textarea>
+
+      <input type="text" id="a" placeholder="Option A">
+      <input type="text" id="b" placeholder="Option B">
+      <input type="text" id="c" placeholder="Option C">
+      <input type="text" id="d" placeholder="Option D">
+
+      <select id="answer">
+        <option value="">Select Correct Answer</option>
+        <option value="A">Option A</option>
+        <option value="B">Option B</option>
+        <option value="C">Option C</option>
+        <option value="D">Option D</option>
+      </select>
+
+      <button class="btn" id="saveBtn" disabled>Save Quiz</button>
+
+      <div class="footer">
+        <a href="quiz-list.html">View Quiz List</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const title = document.getElementById("title");
+    const question = document.getElementById("question");
+    const a = document.getElementById("a");
+    const b = document.getElementById("b");
+    const c = document.getElementById("c");
+    const d = document.getElementById("d");
+    const answer = document.getElementById("answer");
+    const btn = document.getElementById("saveBtn");
+
+    function checkForm() {
+      if (
+        title.value !== "" &&
+        question.value !== "" &&
+        a.value !== "" &&
+        b.value !== "" &&
+        c.value !== "" &&
+        d.value !== "" &&
+        answer.value !== ""
+      ) {
+        btn.disabled = false;
+      } else {
+        btn.disabled = true;
+      }
+    }
+
+    title.addEventListener("input", checkForm);
+    question.addEventListener("input", checkForm);
+    a.addEventListener("input", checkForm);
+    b.addEventListener("input", checkForm);
+    c.addEventListener("input", checkForm);
+    d.addEventListener("input", checkForm);
+    answer.addEventListener("change", checkForm);
+
+    btn.addEventListener("click", () => {
+      alert("Quiz Saved Successfully!");
+      window.location.href = "quiz-list.html";
+    });
+  </script>
+
+</body>
+</html>

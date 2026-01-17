@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================
+   COMMON BODY (NO BACKGROUND HERE)
+   ========================= */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* =========================
+   PAGE-WISE BACKGROUNDS
+   ========================= */
+.home-bg {
+  background:
+    linear-gradient(135deg, rgba(52,152,219,.6), rgba(155,89,182,.6)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7");
+}
+
+.login-bg {
+  background:
+    linear-gradient(135deg, rgba(46,204,113,.6), rgba(39,174,96,.6)),
+    url("https://images.unsplash.com/photo-1521791136064-7986c2920216");
+}
+
+.register-bg {
+  background:
+    linear-gradient(135deg, rgba(241,196,15,.6), rgba(230,126,34,.6)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+}
+
+.create-bg {
+  background:
+    linear-gradient(135deg, rgba(155,89,182,.6), rgba(52,73,94,.6)),
+    url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+}
+
+.list-bg {
+  background:
+    linear-gradient(135deg, rgba(52,231,228,.6), rgba(15,185,177,.6)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
+}
+
+.take-bg {
+  background:
+    linear-gradient(135deg, rgba(231,76,60,.6), rgba(192,57,43,.6)),
+    url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d");
+}
+
+.result-bg {
+  background:
+    linear-gradient(135deg, rgba(46,204,113,.6), rgba(241,196,15,.6)),
+    url("https://images.unsplash.com/photo-1498079022511-d15614cb1c02");
+}
+
+/* =========================
+   CONTAINER & CARD
+   ========================= */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.35);
+}
+
+/* =========================
+   HEADINGS & TEXT
+   ========================= */
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* =========================
+   INPUTS & SELECT
+   ========================= */
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(26,188,156,.6);
+}
+
+/* =========================
+   BUTTONS
+   ========================= */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #1abc9c, #16a085);
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,.25);
+}
+
+.btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+/* =========================
+   HOME BUTTON GRID
+   ========================= */
+.home-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.home-buttons .btn:nth-child(1) {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.home-buttons .btn:nth-child(2) {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+.home-buttons .btn:nth-child(3) {
+  background: linear-gradient(135deg, #9b59b6, #8e44ad);
+}
+
+.home-buttons .btn:nth-child(4) {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+}
+
+/* =========================
+   SHOW PASSWORD & FOOTER
+   ========================= */
+.show-pass {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #1abc9c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* =========================
+   QUIZ LIST & OPTIONS
+   ========================= */
+.quiz-item {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.quiz-item h3 {
+  margin-bottom: 10px;
+}
+
+.option {
+  background: rgba(255,255,255,0.85);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.option label {
+  color: #000;
+  cursor: pointer;
+}
+
+#timer {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 600px) {
+  .card {
+    padding: 24px 20px;
+  }
+
+  h1, h2 {
+    font-size: 22px;
+  }
+}
+.list-bg {
+  background:
+    linear-gradient(135deg, rgba(52,231,228,0.6), rgba(15,185,177,0.6)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
